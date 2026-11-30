@@ -6,7 +6,7 @@
   <meta name="description" content="Live queue table with token, counter, priority and status." />
   <meta name="theme-color" content="#0f172a" />
   <title>Live Queue | QueueLess Smart Queue</title>
-  <link rel="icon" href="logo.svg" type="image/svg+xml" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%232563eb'/%3E%3Ccircle cx='20' cy='20' r='10' stroke='%2338bdf8' stroke-width='3' fill='none'/%3E%3C/svg%3E" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -14,7 +14,7 @@
 
   <header class="header">
     <a class="brand" href="index.html">
-      <img src="logo.svg" width="36" height="36" alt="QueueLess logo" />
+      <svg width="36" height="36" viewBox="0 0 40 40" role="img" aria-label="QueueLess logo"><rect width="40" height="40" rx="8" fill="#2563eb" /><circle cx="20" cy="20" r="10" stroke="#38bdf8" stroke-width="3" fill="none" /><circle cx="20" cy="20" r="3" fill="#38bdf8" /></svg>
       <span><strong>QueueLess <em>SmartDesk</em></strong><small>Queue Portal • <mark>Live</mark></small></span>
     </a>
     <nav class="nav" aria-label="Main navigation">
@@ -30,33 +30,43 @@
     <section class="card" aria-labelledby="queue-title">
       <h2 id="queue-title">Today's Tokens</h2>
       <p>Last updated at <time datetime="10:30">10:30 AM</time></p>
-      <div class="table-wrap">
-        <table>
-          <caption>Tokens currently in the queue</caption>
-          <thead>
-            <tr><th scope="col">Token</th><th scope="col">Visitor</th><th scope="col">Department</th><th scope="col">Counter</th><th scope="col">Priority</th><th scope="col">Status</th></tr>
-          </thead>
-          <tbody>
+      <form class="queue-form">
+        <div class="table-wrap">
+          <table>
+            <caption>Tokens currently in the queue</caption>
+            <thead>
+              <tr><th scope="col">Token</th><th scope="col">Visitor</th><th scope="col">Department</th><th scope="col">Counter</th><th scope="col">Priority</th><th scope="col">Status</th><th scope="col">Action</th></tr>
+            </thead>
+            <tbody>
           <tr>
             <th scope="row">#101</th><td>Aarav Verma</td><td>Consultation Desk</td><td>Counter 2</td>
             <td><span class="tag normal">Normal</span></td><td><span class="tag serve">🔔 Serving</span></td>
+            <td><input type="checkbox" class="rm" id="rm-101" /><label class="rm-btn done" for="rm-101">✔ Done</label></td>
           </tr>
           <tr>
             <th scope="row">#102</th><td>Dr. Kavita Iyer</td><td>Billing &amp; Finance</td><td>Counter 3</td>
             <td><span class="tag vip">🚨 VIP</span></td><td><span class="tag wait">⏳ Waiting</span></td>
+            <td><input type="checkbox" class="rm" id="rm-102" /><label class="rm-btn " for="rm-102">✕ Cancel</label></td>
           </tr>
           <tr>
             <th scope="row">#103</th><td>Rohan Malhotra</td><td>General Inquiry</td><td>Counter 1</td>
             <td><span class="tag normal">Normal</span></td><td><span class="tag wait">⏳ Waiting</span></td>
+            <td><input type="checkbox" class="rm" id="rm-103" /><label class="rm-btn " for="rm-103">✕ Cancel</label></td>
           </tr>
           <tr>
             <th scope="row">#104</th><td>Priya Singh</td><td>Document Verification</td><td>Counter 4</td>
             <td><span class="tag normal">Normal</span></td><td><span class="tag wait">⏳ Waiting</span></td>
+            <td><input type="checkbox" class="rm" id="rm-104" /><label class="rm-btn " for="rm-104">✕ Cancel</label></td>
           </tr>
-          </tbody>
-        </table>
-      </div>
-      <p><a href="book-token.html">+ Book a new token</a></p>
+            </tbody>
+          </table>
+        </div>
+        <p class="empty-msg">🎉 The queue is empty. No tokens waiting.</p>
+        <p class="actions">
+          <a class="btn" href="book-token.html">+ Add new token</a>
+          <button type="reset" class="btn ghost restore">↺ Undo removed tokens</button>
+        </p>
+      </form>
     </section>
   </main>
 
