@@ -45,7 +45,6 @@ mark { background: rgba(16, 185, 129, 0.2); color: var(--green); padding: 1px 6p
 .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
 .grid-2 { display: grid; grid-template-columns: 1.4fr 1fr; gap: 16px; }
 
-/* ===== Hero (gradient background) ===== */
 .hero {
   display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap;
   padding: 32px; border-radius: 14px; border: 1px solid var(--border);
@@ -57,7 +56,6 @@ mark { background: rgba(16, 185, 129, 0.2); color: var(--green); padding: 1px 6p
 .hero figcaption { font-size: 0.8rem; color: var(--muted); }
 .actions { display: flex; gap: 10px; flex-wrap: wrap; }
 
-/* ===== Cards ===== */
 .card {
   position: relative; display: flex; flex-direction: column; gap: 6px;
   padding: 18px; background: var(--card); border: 1px solid var(--border);
@@ -69,12 +67,10 @@ mark { background: rgba(16, 185, 129, 0.2); color: var(--green); padding: 1px 6p
 .center { align-items: center; justify-content: center; text-align: center; }
 meter { width: 100%; }
 
-/* ===== Animations (@keyframes) ===== */
 @keyframes pulse { 50% { opacity: 0.5; transform: scale(1.05); } }
 @keyframes fade-up { from { opacity: 0; transform: translateY(12px); } }
 .pulse { color: var(--green) !important; animation: pulse 1.8s infinite; }
 
-/* ===== Form styling: selectors, pseudo-classes, attribute selectors ===== */
 label { display: block; margin: 12px 0 4px; font-size: 0.85rem; font-weight: 600; }
 label.req::after { content: " *"; color: var(--red); }                  /* ::after */
 input[type="text"], input[type="tel"], input[type="email"], select {    /* attribute selectors */
@@ -98,7 +94,6 @@ form .btn { width: 100%; }
 .btn:hover { opacity: 0.85; }
 audio { width: 100%; max-width: 220px; height: 32px; }
 
-/* ===== Table ===== */
 .table-wrap { overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 0.9rem; }
 caption { text-align: left; padding: 4px 0; color: var(--muted); font-size: 0.8rem; }
@@ -107,14 +102,12 @@ thead th { color: var(--accent); }
 tbody tr:nth-child(even) { background: rgba(255, 255, 255, 0.03); }
 tbody tr:hover { background: rgba(56, 189, 248, 0.08); }
 
-/* ===== Tags ===== */
 .tag { display: inline-block; padding: 3px 10px; border-radius: 99px; font-size: 0.75rem; font-weight: bold; }
 .normal { background: rgba(37, 99, 235, 0.25); color: var(--accent); }
 .vip { background: rgba(239, 68, 68, 0.25); color: var(--red); }
 .serve { background: rgba(16, 185, 129, 0.25); color: var(--green); }
 .wait { background: rgba(245, 158, 11, 0.25); color: var(--amber); }
 
-/* ===== Lists, details & ::marker ===== */
 ol, ul { padding-left: 20px; color: var(--muted); }
 li { margin: 4px 0; }
 li::marker { color: var(--accent); font-weight: bold; }
@@ -122,11 +115,9 @@ details { padding: 8px 0; border-bottom: 1px solid var(--border); }
 summary { cursor: pointer; font-weight: 600; }
 details p { margin-top: 6px; }
 
-/* ===== Footer & external links ===== */
 .footer { margin-top: 20px; padding: 16px; text-align: center; border-top: 1px solid var(--border); }
 a[target="_blank"]::after { content: " ↗"; }
 
-/* ===== Responsive Web Design (@media) ===== */
 @media (max-width: 900px) { .grid-4 { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 640px) {
   .grid-4, .grid-2 { grid-template-columns: 1fr; }
