@@ -41,7 +41,6 @@ mark { background: rgba(16, 185, 129, 0.2); color: var(--green); padding: 1px 6p
 .nav a:hover, .nav a:focus-visible { background: var(--primary); outline: none; }
 .nav a[aria-current="page"] { color: var(--accent); border-bottom-color: var(--accent); }   /* attribute selector */
 
-/* ===== Layout: Flexbox container + CSS Grid ===== */
 .container { max-width: 1050px; margin: 24px auto; padding: 0 16px; display: flex; flex-direction: column; gap: 20px; animation: fade-up 0.5s ease both; }
 .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
 .grid-2 { display: grid; grid-template-columns: 1.4fr 1fr; gap: 16px; }
